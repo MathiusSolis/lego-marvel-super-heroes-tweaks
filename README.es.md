@@ -36,9 +36,7 @@ Probado en la ciudad a 120 FPS: los cruces entre zonas son completamente fluidos
 
 ## Versiones de las tiendas
 
-Estos mods están pensados sobre todo para las versiones de **Steam** y de **GOG**, pero LEGO Marvel Super Heroes no se
-vende en GOG: en PC su versión principal es la de Steam. Si lo tienes de otra tienda, como Epic Games Store, mira más
-abajo. Por ahora solo está probado con la versión de Steam.
+Solo está probado con la versión de **Steam**. Las versiones de otras tiendas no se han probado.
 
 Aun así, el mod **no usa posiciones fijas del ejecutable**: al arrancar busca el código que tiene que corregir por su
 forma (su "huella" de bytes) y lo parchea esté donde esté. Si la huella no aparece, no toca nada y el registro lo
