@@ -8,7 +8,7 @@
  * changes the target.
  *
  * The code is found by its shape (byte pattern plus checks on the 60.0 and 30.0 constants it reads), not a fixed
- * address, so other builds (GOG...) work if the code is the same. Exactly one match is required.
+ * address, so other builds work if the code is the same. Exactly one match is required.
  */
 #include <windows.h>
 #include <stdarg.h>
