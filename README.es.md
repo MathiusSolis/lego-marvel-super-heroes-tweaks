@@ -20,13 +20,14 @@ Es el comienzo del mod: más adelante se sumarán otras mejoras.
 
 Cada vez que cruzas de una zona de la ciudad a otra, el juego carga la zona nueva en segundo plano. El problema está
 en el limitador de FPS del propio juego: **mientras se está cargando algo, limita el juego a 60 FPS, y a veces a 30**.
-Así que, si juegas a 120 FPS, en cada cruce el juego cae a 60 o a 30 durante unos segundos y luego vuelve a subir. Eso
-se siente como un tirón.
+Así que, si juegas por encima de eso, en cada cruce el juego cae a 60 o a 30 durante unos segundos y luego vuelve a
+subir. Eso se siente como un tirón, y mientras más alta sea tu tasa de FPS, más se nota.
 
 lego-marvel-super-heroes-tweaks hace que el limitador ya no cambie su objetivo durante las cargas. La carga sigue
 igual; solo que el juego ya no se frena mientras tanto.
 
-Probado en la ciudad a 120 FPS: los cruces entre zonas son completamente fluidos.
+La corrección no depende de la tasa de FPS: debería funcionar igual a cualquiera que el juego soporte. Se probó en la
+ciudad a 120 FPS: los cruces entre zonas son completamente fluidos.
 
 ## Próximamente
 

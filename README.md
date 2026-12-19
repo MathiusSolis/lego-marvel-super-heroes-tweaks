@@ -20,13 +20,14 @@ This is where the mod starts: more improvements will follow.
 
 Every time you cross from one area of the city to another, the game loads the new area in the background. The problem
 is in the game's own frame limiter: **while something is loading, it caps the game at 60 fps, and sometimes at 30**.
-So if you play at 120 fps, at every crossing the game drops to 60 or 30 for a few seconds and then climbs back up.
-That feels like a hitch.
+So if you play above that, at every crossing the game drops to 60 or 30 for a few seconds and then climbs back up.
+That feels like a hitch, and the higher your frame rate, the more you notice it.
 
 lego-marvel-super-heroes-tweaks makes the limiter keep its target while loading. Loading works just the same; the game
 simply no longer slows down meanwhile.
 
-Tested in the city at 120 fps: crossing between areas is completely smooth.
+The fix does not depend on the frame rate: it should work just the same at any rate the game supports. It was tested
+in the city at 120 fps: crossing between areas is completely smooth.
 
 ## Coming later
 
